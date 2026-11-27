@@ -350,6 +350,20 @@ footer .footer-list {
   background-color: #a12b2b;
 }
 
+#resumen-carrito {
+  margin-top: 2.5rem;
+  padding: 1.8rem 3rem;
+  background-color: #e0e3e7;
+  border-radius: 1.8rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.total-carrito {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #1a1c1b;
+}
+
 /* Ajuste responsive para celulares en vista horizontal */
 @media (max-width: 600px) {
   #contenedor-carrito .card {
