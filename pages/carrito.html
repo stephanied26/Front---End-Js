@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="div-logo">
+        <a class="logo" href="../index.html">
+          <img src="../img/tecnologia.png" alt="Logo de la página" />
+        </a>
+        <p class="text-logo">CASA TECH</p>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">INICIO</a></li>
+          <li><a href="./contacto.html">CONTACTO</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono">
+              🛒 <span id="contador-carrito"></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Carrito de compras</h1>
+      <section id="contenedor-carrito" class="contenedor-tarjetas">
+        <!-- Productos del carrito -->
+      </section>
+      <div id="acciones-carrito" class="acciones-carrito">
+        <!-- Botones de eliminar y finalizar compra se agregan desde JS -->
+      </div>
+      <section id="resumen-carrito">
+        <!-- Aca ira el resumen del carrito -->
+      </section>
+    </main>
+    <footer>
+      <p>Sitio realizado por Stephanie Dominguez</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="../img/logo-whatsapp.png" alt="Logo whatsapp" /></li>
+          <li><img src="../img/logo-instagram.png" alt="Logo instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="../js/carrito.js"></script>
+  </body>
+</html>

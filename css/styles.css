@@ -224,7 +224,7 @@ footer .footer-list {
 
 /* Botón fijado al fondo de la tarjeta */
 .card .btn {
-  width: 100%;
+  width: 85%;
   margin-top: auto; /* Garantiza que siempre esté alineado en la base de la tarjeta */
 }
 
@@ -278,6 +278,88 @@ footer .footer-list {
 .grupo-input textarea {
   min-height: 10rem;
   resize: vertical;
+}
+
+/* ESTILOS DEL CARRITO */
+#contenedor-carrito {
+  width: 100%;
+  max-width: 80rem;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+#contenedor-carrito .card {
+  width: 100%;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  gap: 2rem;
+  border-radius: 1.5rem;
+}
+
+#contenedor-carrito .card img {
+  width: 8rem;
+  height: 8rem;
+  object-fit: contain;
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 0.5rem;
+}
+
+#contenedor-carrito .card h3 {
+  font-size: 1.8rem;
+  flex: 1; /* Toma el espacio sobrante y alinea todo */
+  text-align: left;
+}
+
+#contenedor-carrito .card .precio {
+  font-size: 1.8rem;
+  padding: 0;
+}
+
+#contenedor-carrito .card .btn-eliminar-carrito {
+  width: auto; /* Sobrescribe el width: 100% de .card .btn */
+  margin-top: 0; /* Sobrescribe el margin-top: auto */
+  padding: 1rem 1.8rem;
+  font-size: 1.4rem;
+  background-color: #535151;
+  color: #fff;
+}
+
+#contenedor-carrito .card .btn-eliminar-carrito:hover {
+  background-color: #a12b2b;
+}
+
+.acciones-carrito {
+  margin-top: 3rem;
+}
+
+.mensaje-carrito-vacio {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.btn-vaciar-carrito {
+  background-color: #1a1c1b;
+  color: #eff3f3;
+}
+
+.btn-vaciar-carrito:hover {
+  background-color: #a12b2b;
+}
+
+/* Ajuste responsive para celulares en vista horizontal */
+@media (max-width: 600px) {
+  #contenedor-carrito .card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #contenedor-carrito .card h3 {
+    text-align: center;
+  }
 }
 
 @media (max-width: 600px) {
